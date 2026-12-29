@@ -1,0 +1,4 @@
+# Librerías de CardScout. Se instalan con: pip install -r requirements.txt
+
+# Pedir datos a la API de TCGdex (fase 1, paso 1)
+requests==2.34.2
